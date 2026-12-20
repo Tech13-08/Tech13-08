@@ -1,0 +1,25 @@
+name: update menu prices
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["config.json", "scripts/generate_menu.py", "assets/**"]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/generate_menu.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add menu.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "menu: update prices"
+            git push
+          fi
