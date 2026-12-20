@@ -1,0 +1,24 @@
+{
+  "owner": "Tech13-08",
+  "title": "hi, i'm falak",
+  "subtitle": "Backend Systems · AI/ML Infra · Agentic Tooling",
+  "projects": [
+    {"repo": "sift", "description": "watches my inboxes and sends a digest of the mail that actually matters, built in Go.", "fallback_commits": 12},
+    {"repo": "v60-flow-rl", "description": "pour-over coffee as an RL environment, built in Python.", "fallback_commits": 15},
+    {"repo": "falaktulsi.com", "description": "my site. apparently the most expensive thing here....for now.", "fallback_commits": 48}
+  ],
+  "pantry": "Python · Go · TypeScript · PyTorch · Postgres · Docker",
+  "baristas_note": [
+    "Likes to spend mornings getting checkmated, afternoons brewing coffee, and nights reading a good book.",
+    "On the weekends: hitting 10s at the archery range or working on something mechanical in the garage.",
+    "Wants to own a motorcycle one day."
+  ],
+  "footer": "prices in commits, updated daily. no refunds.",
+  "links": [
+    {"label": "sift", "url": "https://github.com/Tech13-08/sift"},
+    {"label": "v60-flow-rl", "url": "https://github.com/Tech13-08/v60-flow-rl"},
+    {"label": "falaktulsi.com", "url": "https://github.com/Tech13-08/falaktulsi.com"},
+    {"label": "linkedin", "url": "https://www.linkedin.com/in/falak-tulsi"},
+    {"label": "site", "url": "https://falaktulsi.com"}
+  ]
+}
